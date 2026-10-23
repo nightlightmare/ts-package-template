@@ -57,4 +57,5 @@ MIT © nightlightmare
 4. Update the per-subpath checks in `scripts/smoke.mjs`.
 5. `pnpm install && pnpm coverage && pnpm build && pnpm smoke && pnpm check:publish && pnpm size`
 6. npmjs.com → package → **Settings → Trusted Publisher**: GitHub Actions, this repo, workflow `release.yml`.
-7. Create the triage labels: `for l in needs-triage needs-info ready-for-agent ready-for-human wontfix; do gh label create $l; done`
+7. When the first release is ready, remove `"private": true` from `package.json`. Until then the release workflow publishes nothing.
+8. Create the triage labels: `for l in needs-triage needs-info ready-for-agent ready-for-human wontfix; do gh label create $l; done`
